@@ -4,11 +4,12 @@ from etl_tester.validation import validate_row_count
 
 @pytest.fixture(scope="module")
 def db():
-    db = DataBaseHelper(host="localhost", user="root", password="pass", database="etl_db")
+    db = DataBaseHelper("localhost", "root", "Manish@123", "manesh")
     yield db
     db.close()
 
 def test_row_count(db):
-    src_count = db.row_count("source_table")
-    tgt_count = db.row_count("target_table")
+    src_count = db.row_count("student")
+    tgt_count = db.row_count("student_backup")
+
     validate_row_count(src_count, tgt_count)

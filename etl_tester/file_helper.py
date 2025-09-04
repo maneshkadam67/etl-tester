@@ -8,3 +8,4 @@ def load_excel(path, sheet=0):
 
 def load_parquet(path):
     return pd.read_parquet(path)
+

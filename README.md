@@ -17,4 +17,6 @@ pip install -e .
 Run test
 pytest -v
 
+#to install directly from git hub
+pip install git+https://github.com/maneshkadam67/etl_tester_lib.git
 
